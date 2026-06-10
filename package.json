@@ -1,0 +1,31 @@
+{
+  "name": "run-react-tsx",
+  "version": "0.1.0",
+  "description": "Run a single React .tsx file in the browser: dev server + HMR, zero config",
+  "type": "module",
+  "bin": {
+    "run-react-tsx": "./bin/cli.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "keywords": [
+    "react",
+    "tsx",
+    "vite",
+    "dev-server",
+    "playground",
+    "cli"
+  ],
+  "author": "mevanlc",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "vite": "^8.0.16"
+  }
+}
