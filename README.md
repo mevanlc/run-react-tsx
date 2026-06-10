@@ -6,6 +6,12 @@ Run a single React `.tsx` file in the browser — no project setup, no config.
 npx run-react-tsx <filename.tsx>
 ```
 
+Made for running AI-generated components — Claude artifacts, v0, ChatGPT
+canvas — without scaffolding a project around them. Download the file, run it:
+the usual suspects (`lucide-react`, `recharts`, shadcn companions, Tailwind
+classes) are detected and wired up automatically, and nothing is written next
+to your file.
+
 This starts a Vite dev server and opens your browser at it. The file's
 **default export** is rendered into the page as a React component, with hot
 module replacement (React Fast Refresh): edit the file, save, and the page
